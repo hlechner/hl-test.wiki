@@ -16,3 +16,10 @@ Numix Base colors reference:
 #### Not too common:
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071468/095783d4-b096-11e5-88b8-83585b6a1768.png)``#ef555cff`` - ex: ``16/status/battery-000.svg``  
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071523/d35b7d1a-b097-11e5-9173-f582e505b173.png)``#52c8ffff`` - ex: ``category/applications-internet.svg``  
+
+#### Directories:
+![image](https://cloud.githubusercontent.com/assets/11244067/12071566/ca42cb1e-b099-11e5-9183-0dfac778079e.png)``#42a5f5ff`` - blue-folder.svg  
+![image](https://cloud.githubusercontent.com/assets/11244067/12071573/01e73a78-b09a-11e5-9064-f05a001c34c9.png)``#8d6e63ff`` - brown-folder.svg  
+![image](https://cloud.githubusercontent.com/assets/11244067/12071575/3d1142b0-b09a-11e5-9736-b2b933bf2fc4.png)``#ffa726ff`` - default-folder.svg  
+![image](https://cloud.githubusercontent.com/assets/11244067/12071578/6bb3e38e-b09a-11e5-91dd-6fef0c1b192e.png)``#66bb6aff`` - green-folder.svg  
+![image](https://cloud.githubusercontent.com/assets/11244067/12071584/a70da1c2-b09a-11e5-8138-b1ddb71101d6.png)``#bdbdbdff`` - grey-folder.svg
