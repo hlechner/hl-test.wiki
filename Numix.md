@@ -1,10 +1,9 @@
 Numix Base colors reference:
 ================
 
-- ![image](https://cloud.githubusercontent.com/assets/11244067/12071342/23b53efe-b08e-11e5-9050-6bb5323a0099.png)``#fefefeff``
-- ![image](https://cloud.githubusercontent.com/assets/11244067/12071346/5196386e-b08e-11e5-80e9-c4568718b327.png)``#555555ff``
-- ![image](https://cloud.githubusercontent.com/assets/11244067/12071349/78b4fb60-b08e-11e5-936b-f7d5a19ea6ac.png)``#888888ff``
-- ![image](https://cloud.githubusercontent.com/assets/11244067/12071352/8e3bc8ec-b08e-11e5-904a-d349f2b1e5ed.png)
-``#202020ff``
-- ![image](https://cloud.githubusercontent.com/assets/11244067/12071356/a6ff05d8-b08e-11e5-96d1-d8fb43969f09.png)
-``#2aa198ff``
+![image](https://cloud.githubusercontent.com/assets/11244067/12071342/23b53efe-b08e-11e5-9050-6bb5323a0099.png)``#fefefeff``  
+![image](https://cloud.githubusercontent.com/assets/11244067/12071349/78b4fb60-b08e-11e5-936b-f7d5a19ea6ac.png)``#888888ff``  
+![image](https://cloud.githubusercontent.com/assets/11244067/12071346/5196386e-b08e-11e5-80e9-c4568718b327.png)``#555555ff``  
+![image](https://cloud.githubusercontent.com/assets/11244067/12071352/8e3bc8ec-b08e-11e5-904a-d349f2b1e5ed.png)``#202020ff``  
+
+![image](https://cloud.githubusercontent.com/assets/11244067/12071356/a6ff05d8-b08e-11e5-96d1-d8fb43969f09.png)``#2aa198ff`` - Example: ``action/edit-find.svg``  
