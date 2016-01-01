@@ -1,6 +1,7 @@
 Numix Base colors reference:
 ================
 
+####Common Used:
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071342/23b53efe-b08e-11e5-9050-6bb5323a0099.png)``#fefefeff``  
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071349/78b4fb60-b08e-11e5-936b-f7d5a19ea6ac.png)``#888888ff``  
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071346/5196386e-b08e-11e5-80e9-c4568718b327.png)``#555555ff``  
@@ -11,3 +12,6 @@ Numix Base colors reference:
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071399/6e9897ec-b091-11e5-8d66-f24e573bc88d.png)``#dc322fff`` - ex: ``action/window-close.svg``  
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071422/060e57b4-b093-11e5-85d1-52670ce2f36e.png)``#859900ff`` - ex: ``action/media-playback-start.svg``  
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071433/8f15db4a-b093-11e5-8a92-cda5a7672c84.png)``#6c71c4ff`` - ex: ``action/object-rotate-right.svg``  
+
+#### Not too common:
+![image](https://cloud.githubusercontent.com/assets/11244067/12071468/095783d4-b096-11e5-88b8-83585b6a1768.png)``#ef555cff`` - ex: ``16/status/battery-000.svg``  
