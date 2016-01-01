@@ -22,4 +22,9 @@ Numix Base colors reference:
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071573/01e73a78-b09a-11e5-9064-f05a001c34c9.png)``#8d6e63ff`` - brown-folder.svg  
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071575/3d1142b0-b09a-11e5-9736-b2b933bf2fc4.png)``#ffa726ff`` - default-folder.svg  
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071578/6bb3e38e-b09a-11e5-91dd-6fef0c1b192e.png)``#66bb6aff`` - green-folder.svg  
-![image](https://cloud.githubusercontent.com/assets/11244067/12071584/a70da1c2-b09a-11e5-8138-b1ddb71101d6.png)``#bdbdbdff`` - grey-folder.svg
+![image](https://cloud.githubusercontent.com/assets/11244067/12071584/a70da1c2-b09a-11e5-8138-b1ddb71101d6.png)``#bdbdbdff`` - grey-folder.svg  
+![image](https://cloud.githubusercontent.com/assets/11244067/12071632/6ff21c52-b09c-11e5-9069-610c840a21c8.png)``#f57c00ff`` - orange-folder.svg  
+![image](https://cloud.githubusercontent.com/assets/11244067/12071639/00c451d2-b09d-11e5-886c-d9dc0fe3a617.png)``#f06292ff`` - pink-folder.svg  
+![image](https://cloud.githubusercontent.com/assets/11244067/12071643/1dd2a684-b09d-11e5-8ec1-2e1b3a606dc9.png)``#7e57c2ff`` - purple-folder.svg  
+![image](https://cloud.githubusercontent.com/assets/11244067/12071645/2d653800-b09d-11e5-93e9-17b9a94e4e96.png)``#ef5350ff`` - red-folder.svg  
+![image](https://cloud.githubusercontent.com/assets/11244067/12071647/417250b2-b09d-11e5-99e7-0a41842c11d7.png)``#ffca28ff`` - yellow-folder.svg  
