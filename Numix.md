@@ -42,4 +42,5 @@ Numix Tips:
 - Except just a few cases, the icons should be made for all sizes available in Numix: 16,22,24,32,48,64
 - You can't define the icon as other license than [GPL v3](http://www.gnu.org/licenses/gpl-3.0.en.html) or further GPL version, which is used on Numix Icon project
 - Do not add a copyright notice of you to avoid conflict with the project's license
-- The font common used on mimetypes and some others icons is **Ubuntu Mono**, if used as mimetype title uses **bold** instead of regular.
+- The font common used on mimetypes and some others icons is **Ubuntu Mono**, if used as mimetype title uses **bold** instead of regular
+- Remove any unnecessary parts that will not be showed on icon, it'll reduce the file size and the rendering time
