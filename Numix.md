@@ -9,4 +9,5 @@ Numix Base colors reference:
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071356/a6ff05d8-b08e-11e5-96d1-d8fb43969f09.png)``#2aa198ff`` - ex: ``action/edit-find.svg``  
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071372/5f3e9e46-b090-11e5-8e4d-acf12c8325e1.png)``#268bd2ff`` - ex: ``action/help-about.svg``  
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071399/6e9897ec-b091-11e5-8d66-f24e573bc88d.png)``#dc322fff`` - ex: ``action/window-close.svg``  
-![image](https://cloud.githubusercontent.com/assets/11244067/12071422/060e57b4-b093-11e5-85d1-52670ce2f36e.png)``#859900ff`` - ex: ``action/media-playback-start.svg``
+![image](https://cloud.githubusercontent.com/assets/11244067/12071422/060e57b4-b093-11e5-85d1-52670ce2f36e.png)``#859900ff`` - ex: ``action/media-playback-start.svg``  
+![image](https://cloud.githubusercontent.com/assets/11244067/12071433/8f15db4a-b093-11e5-8a92-cda5a7672c84.png)``#6c71c4ff`` - ex: ``action/object-rotate-right.svg``  
