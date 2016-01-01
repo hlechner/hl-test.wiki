@@ -15,3 +15,4 @@ Numix Base colors reference:
 
 #### Not too common:
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071468/095783d4-b096-11e5-88b8-83585b6a1768.png)``#ef555cff`` - ex: ``16/status/battery-000.svg``  
+![image](https://cloud.githubusercontent.com/assets/11244067/12071523/d35b7d1a-b097-11e5-9173-f582e505b173.png)``#52c8ffff`` - ex: ``category/applications-internet.svg``  
