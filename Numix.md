@@ -39,3 +39,4 @@ Numix Tips:
 - Do not use paths to hide some part of other paths (in this case integrate them)
 - You should align the icons to the grid when possible to avoid blurry icons
 - On mimetype icons the ideal is to keep the symbols just monochromatic 
+- Except just a few cases, the icons should be made for all sizes available in Numix: 16,22,24,32,48,64
