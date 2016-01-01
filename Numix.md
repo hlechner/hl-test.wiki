@@ -16,6 +16,7 @@ Numix Base colors reference:
 #### Not too common:
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071468/095783d4-b096-11e5-88b8-83585b6a1768.png)``#ef555cff`` - ex: ``16/status/battery-000.svg``  
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071523/d35b7d1a-b097-11e5-9173-f582e505b173.png)``#52c8ffff`` - ex: ``category/applications-internet.svg``  
+![image](https://cloud.githubusercontent.com/assets/11244067/12071675/0310c112-b09f-11e5-9440-c9fbfab56f6e.png)``#eee6d4ff`` - ex: ``devices/media-cdr.svg``  
 
 #### Directories:
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071566/ca42cb1e-b099-11e5-9183-0dfac778079e.png)``#42a5f5ff`` - blue-folder.svg  
