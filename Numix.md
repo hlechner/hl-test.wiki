@@ -45,3 +45,4 @@ Numix Tips:
 - The font common used on mimetypes and some others icons is **Ubuntu Mono**, if used as mimetype title uses **bold** instead of regular
 - Remove any unnecessary parts that will not be showed on icon, it'll reduce the file size and the rendering time
 - Try to keep the modern and flat style on icons
+- Avoid copyrighted material that was not directly related to icon itself.
