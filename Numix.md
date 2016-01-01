@@ -29,3 +29,12 @@ Numix Base colors reference:
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071643/1dd2a684-b09d-11e5-8ec1-2e1b3a606dc9.png)``#7e57c2ff`` - purple-folder.svg  
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071645/2d653800-b09d-11e5-93e9-17b9a94e4e96.png)``#ef5350ff`` - red-folder.svg  
 ![image](https://cloud.githubusercontent.com/assets/11244067/12071647/417250b2-b09d-11e5-99e7-0a41842c11d7.png)``#ffca28ff`` - yellow-folder.svg  
+
+Numix Tips:
+================
+- Convert all strokes to path
+- Convert squares to path
+- Convert circles to path
+- Convert fonts to path
+- Do not use paths to hide some part of other paths (in this case integrate them)
+- You should align the icons to the grid when possible to avoid blurry icons
