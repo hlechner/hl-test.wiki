@@ -38,3 +38,4 @@ Numix Tips:
 - Convert fonts to path
 - Do not use paths to hide some part of other paths (in this case integrate them)
 - You should align the icons to the grid when possible to avoid blurry icons
+- On mimetype icons the ideal is to keep the symbols just monochromatic 
